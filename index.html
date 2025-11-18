@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engel & Völkers - Luxury Real Estate Reimagined</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" fill="#1a2b4a"/>
+                        <path d="M10 28V12L20 8L30 12V28L20 32L10 28Z" stroke="#c9a961" stroke-width="1.5" fill="none"/>
+                        <path d="M10 12L20 16L30 12M20 16V32" stroke="#c9a961" stroke-width="1.5"/>
+                    </svg>
+                    <span class="logo-text">Engel & Völkers</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Search</a></li>
+                    <li><a href="#">Locations</a></li>
+                    <li><a href="#">Lifestyle</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#" class="nav-cta">Contact an Advisor</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Sentence Builder Search -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Find Your Perfect Lifestyle</h1>
+                <p class="hero-subtitle">Luxury properties tailored to how you want to live</p>
+
+                <!-- Sentence Builder Search Bar -->
+                <div class="search-builder">
+                    <div class="search-sentence">
+                        <span class="search-prefix">I am looking for a</span>
+
+                        <!-- Property Type Dropdown -->
+                        <div class="search-input-wrapper">
+                            <input type="text"
+                                   id="propertyType"
+                                   class="search-input"
+                                   placeholder="Property Type"
+                                   autocomplete="off">
+                            <div class="dropdown" id="propertyDropdown">
+                                <div class="dropdown-item" data-value="villa">Villa</div>
+                                <div class="dropdown-item" data-value="chalet">Chalet</div>
+                                <div class="dropdown-item" data-value="penthouse">Penthouse</div>
+                                <div class="dropdown-item" data-value="estate">Estate</div>
+                                <div class="dropdown-item" data-value="apartment">Luxury Apartment</div>
+                                <div class="dropdown-item" data-value="waterfront">Waterfront Property</div>
+                            </div>
+                        </div>
+
+                        <span class="search-connector">in</span>
+
+                        <!-- Location Dropdown with Lifestyle Suggestions -->
+                        <div class="search-input-wrapper">
+                            <input type="text"
+                                   id="location"
+                                   class="search-input"
+                                   placeholder="Location"
+                                   autocomplete="off">
+                            <div class="dropdown" id="locationDropdown">
+                                <!-- Populated dynamically based on input -->
+                            </div>
+                        </div>
+
+                        <span class="search-connector">that supports</span>
+
+                        <!-- Lifestyle Dropdown -->
+                        <div class="search-input-wrapper">
+                            <input type="text"
+                                   id="lifestyle"
+                                   class="search-input"
+                                   placeholder="Lifestyle"
+                                   autocomplete="off">
+                            <div class="dropdown" id="lifestyleDropdown">
+                                <div class="dropdown-item" data-value="skiing">
+                                    <span class="dropdown-icon">⛷️</span>
+                                    <span>Skiing & Winter Sports</span>
+                                </div>
+                                <div class="dropdown-item" data-value="beachfront">
+                                    <span class="dropdown-icon">🏖️</span>
+                                    <span>Beachfront Living</span>
+                                </div>
+                                <div class="dropdown-item" data-value="golf">
+                                    <span class="dropdown-icon">⛳</span>
+                                    <span>Golf Course Access</span>
+                                </div>
+                                <div class="dropdown-item" data-value="city">
+                                    <span class="dropdown-icon">🌆</span>
+                                    <span>Urban & Nightlife</span>
+                                </div>
+                                <div class="dropdown-item" data-value="vineyard">
+                                    <span class="dropdown-icon">🍷</span>
+                                    <span>Vineyard & Wine Country</span>
+                                </div>
+                                <div class="dropdown-item" data-value="equestrian">
+                                    <span class="dropdown-icon">🐎</span>
+                                    <span>Equestrian Facilities</span>
+                                </div>
+                                <div class="dropdown-item" data-value="privacy">
+                                    <span class="dropdown-icon">🏔️</span>
+                                    <span>Privacy & Seclusion</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Action Button -->
+                    <button class="search-button" id="searchButton">
+                        <span id="buttonText">Start Your Search</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Quick Lifestyle Chips -->
+                <div class="lifestyle-chips">
+                    <span class="chip-label">Popular:</span>
+                    <button class="chip" data-lifestyle="skiing">⛷️ Ski Properties</button>
+                    <button class="chip" data-lifestyle="beachfront">🏖️ Beachfront</button>
+                    <button class="chip" data-lifestyle="golf">⛳ Golf Estates</button>
+                    <button class="chip" data-lifestyle="vineyard">🍷 Wine Country</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Lifestyle Categories -->
+    <section class="lifestyle-categories">
+        <div class="container">
+            <h2 class="section-title">Discover Properties by Lifestyle</h2>
+            <p class="section-subtitle">We understand that luxury is personal. Find homes that match how you want to live.</p>
+
+            <div class="categories-grid">
+                <div class="category-card" data-lifestyle="skiing">
+                    <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800') center/cover;"></div>
+                    <div class="category-content">
+                        <h3>Alpine Ski Retreats</h3>
+                        <p>Slope-side chalets with direct lift access</p>
+                        <span class="category-count">128 Properties</span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-lifestyle="beachfront">
+                    <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800') center/cover;"></div>
+                    <div class="category-content">
+                        <h3>Oceanfront Estates</h3>
+                        <p>Private beaches and panoramic water views</p>
+                        <span class="category-count">95 Properties</span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-lifestyle="golf">
+                    <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=800') center/cover;"></div>
+                    <div class="category-content">
+                        <h3>Golf Course Living</h3>
+                        <p>Fairway views and exclusive club access</p>
+                        <span class="category-count">76 Properties</span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-lifestyle="city">
+                    <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800') center/cover;"></div>
+                    <div class="category-content">
+                        <h3>Urban Penthouses</h3>
+                        <p>City centers with culture and nightlife</p>
+                        <span class="category-count">203 Properties</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why This Approach Works -->
+    <section class="approach-section">
+        <div class="container">
+            <div class="approach-content">
+                <h2>Finding Your Home Should Be Effortless</h2>
+                <p class="approach-intro">We've redesigned the search experience based on how you actually think about luxury properties.</p>
+
+                <div class="approach-features">
+                    <div class="feature">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Unified Input</h3>
+                        <p>Tell us your dream in one sentence. Location + lifestyle + property type, all in one intuitive search.</p>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">💡</div>
+                        <h3>Smart Suggestions</h3>
+                        <p>As you type, we suggest lifestyle-matched locations. "Aspen" becomes "Aspen (Ski Properties)" automatically.</p>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">✨</div>
+                        <h3>Transparent Results</h3>
+                        <p>Every property shows why it matched your search, with lifestyle scores and amenity highlights.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Engel & Völkers</h4>
+                    <p>Luxury Real Estate</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Residential</a></li>
+                        <li><a href="#">Commercial</a></li>
+                        <li><a href="#">Yachts</a></li>
+                        <li><a href="#">Private Jets</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Advisors</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Speak with a luxury property advisor</p>
+                    <a href="#" class="footer-cta">Get in Touch</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Engel & Völkers. All rights reserved. Redesigned with Norman's Action Cycle principles.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

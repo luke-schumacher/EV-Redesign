@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Start Guide - E&V Redesign</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #1a2b4a 0%, #2d4a6f 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #1a2b4a;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #c9a961;
+            padding-bottom: 1rem;
+        }
+
+        h2 {
+            color: #1a2b4a;
+            font-size: 1.8rem;
+            margin: 2rem 0 1rem 0;
+        }
+
+        h3 {
+            color: #2d4a6f;
+            font-size: 1.3rem;
+            margin: 1.5rem 0 0.5rem 0;
+        }
+
+        p, li {
+            color: #666;
+            font-size: 1.05rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background: #fff9e6;
+            border-left: 4px solid #c9a961;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+
+        .highlight strong {
+            color: #1a2b4a;
+        }
+
+        .nav-buttons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .nav-btn {
+            display: block;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #1a2b4a 0%, #2d4a6f 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(26, 43, 74, 0.4);
+        }
+
+        .nav-btn .emoji {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .checklist {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .checklist li {
+            padding: 0.5rem 0;
+            padding-left: 2rem;
+            position: relative;
+        }
+
+        .checklist li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #c9a961;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .feature-card {
+            background: #f8f8f8;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid #c9a961;
+        }
+
+        .feature-card h4 {
+            color: #1a2b4a;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        code {
+            background: #f0f0f0;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #c9a961;
+            font-weight: 600;
+        }
+
+        .banner {
+            background: linear-gradient(135deg, #c9a961 0%, #d4b876 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .banner h2 {
+            color: white;
+            margin: 0;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="banner">
+            <h2>🏠 Welcome to the Enhanced Engel & Völkers Experience</h2>
+        </div>
+
+        <h1>Quick Start Guide</h1>
+        <p><strong>A luxury real estate interface redesigned using Norman's Action Cycle</strong></p>
+
+        <div class="highlight">
+            <strong>🎯 Purpose:</strong> This project demonstrates how applying Don Norman's Action Cycle can dramatically improve user experience by reducing cognitive load and making both actions and results transparent.
+        </div>
+
+        <div class="nav-buttons">
+            <a href="index.html" class="nav-btn">
+                <span class="emoji">🏡</span>
+                Homepage<br>
+                <small>Sentence Builder Search</small>
+            </a>
+            <a href="results.html" class="nav-btn">
+                <span class="emoji">🔍</span>
+                Results Page<br>
+                <small>Contextual Headers</small>
+            </a>
+            <a href="property.html" class="nav-btn">
+                <span class="emoji">📊</span>
+                Property Detail<br>
+                <small>Match Dashboard</small>
+            </a>
+        </div>
+
+        <h2>🚀 What to Try</h2>
+
+        <h3>On the Homepage (index.html)</h3>
+        <ul class="checklist">
+            <li>Click on the <strong>Property Type</strong> input and select a type</li>
+            <li>Type "Aspen" in the <strong>Location</strong> field - notice the lifestyle-specific suggestions</li>
+            <li>Select a <strong>Lifestyle</strong> option</li>
+            <li><strong>Watch the search button text change</strong> dynamically as you fill out the form</li>
+            <li>Click the quick lifestyle chips (⛷️ Ski Properties, etc.)</li>
+            <li>Explore the lifestyle category cards</li>
+        </ul>
+
+        <h3>On the Results Page (results.html)</h3>
+        <ul class="checklist">
+            <li>Notice the <strong>contextual header</strong>: "⛷️ Ski Properties in Aspen"</li>
+            <li>See how each property card has a <strong>"Why it matches"</strong> explanation</li>
+            <li>Check the <strong>lifestyle tags</strong> on property images</li>
+            <li>Look at the <strong>match percentage badges</strong> on each card</li>
+            <li>View the <strong>mini lifestyle scores</strong> at the bottom of each card</li>
+            <li>Hover over the map pins with ski icons</li>
+        </ul>
+
+        <h3>On the Property Detail Page (property.html)</h3>
+        <ul class="checklist">
+            <li>See the <strong>large "95% Overall Match"</strong> dashboard</li>
+            <li>Explore the <strong>detailed lifestyle scores</strong> with explanations</li>
+            <li>Read the <strong>"Why This Property Matches"</strong> section</li>
+            <li>Notice how each score has a visual bar and explanation</li>
+            <li>Try the contact form and action buttons</li>
+        </ul>
+
+        <h2>📚 Norman's Action Cycle Implementation</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h4>Gulf of Execution</h4>
+                <p><strong>Goal:</strong> Find a ski chalet<br>
+                <strong>Solution:</strong> Sentence builder guides you through expressing your exact needs in one interface.</p>
+            </div>
+            <div class="feature-card">
+                <h4>Gulf of Evaluation</h4>
+                <p><strong>Goal:</strong> Know if results match<br>
+                <strong>Solution:</strong> Contextual headers, match tags, and score dashboards make it crystal clear.</p>
+            </div>
+        </div>
+
+        <h2>🎨 Key Features</h2>
+
+        <h3>1. Sentence Builder Search</h3>
+        <p>Instead of: <em>"Type city name, then apply 15 filters"</em></p>
+        <p>You get: <em>"I am looking for a [Chalet] in [Aspen] that supports [Skiing]"</em></p>
+        <p><strong>Benefit:</strong> Combines all search dimensions in one natural interface</p>
+
+        <h3>2. Smart Lifestyle Suggestions</h3>
+        <p>Type "Aspen" and get:</p>
+        <ul>
+            <li>Aspen, CO (Ski Properties)</li>
+            <li>Aspen, CO (Mountain Views)</li>
+            <li>Aspen, CO (Downtown/Nightlife)</li>
+        </ul>
+        <p><strong>Benefit:</strong> Pre-filtered results based on your actual intent</p>
+
+        <h3>3. Dynamic Action Button</h3>
+        <p>The search button changes from:</p>
+        <ul>
+            <li><code>Start Your Search</code> (empty)</li>
+            <li><code>Find Ski Properties</code> (lifestyle selected)</li>
+            <li><code>Find Ski Chalets in Aspen</code> (all fields filled)</li>
+        </ul>
+        <p><strong>Benefit:</strong> Confirms you're about to do the right thing</p>
+
+        <h3>4. Match Score Dashboard</h3>
+        <p>See exactly why a property appeared:</p>
+        <ul>
+            <li>⛷️ Skiing Access: 10/10 - "Direct ski-in/ski-out, 2 min to lift"</li>
+            <li>🏔️ Mountain Views: 10/10 - "Panoramic views from every room"</li>
+            <li>🔒 Privacy: 8/10 - "Secluded location with gated access"</li>
+        </ul>
+        <p><strong>Benefit:</strong> Compare results against your original goal</p>
+
+        <h2>💡 The Theory Behind It</h2>
+
+        <div class="highlight">
+            <strong>Norman's Seven Stages of Action:</strong><br><br>
+            <strong>Execution Side (Doing):</strong><br>
+            1. Goal → 2. Plan → 3. Specify → 4. Perform<br><br>
+            <strong>Evaluation Side (Checking):</strong><br>
+            5. Perceive → 6. Interpret → 7. Compare<br><br>
+            This interface bridges both "gulfs" by making every stage transparent and easy.
+        </div>
+
+        <h2>🔧 Technical Details</h2>
+        <ul>
+            <li><strong>Pure HTML/CSS/JavaScript</strong> - No frameworks needed</li>
+            <li><strong>Responsive Design</strong> - Works on desktop, tablet, mobile</li>
+            <li><strong>Accessibility</strong> - Semantic HTML and proper ARIA labels</li>
+            <li><strong>Performance</strong> - Optimized animations and interactions</li>
+        </ul>
+
+        <h2>📖 File Structure</h2>
+        <ul>
+            <li><code>index.html</code> - Homepage with sentence builder</li>
+            <li><code>results.html</code> - Search results with match indicators</li>
+            <li><code>property.html</code> - Property detail with dashboard</li>
+            <li><code>styles.css</code> - All styling (900+ lines)</li>
+            <li><code>script.js</code> - Interactive features (350+ lines)</li>
+            <li><code>README.md</code> - Complete documentation</li>
+        </ul>
+
+        <h2>✅ What Makes This Different</h2>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 1rem 0;">
+            <tr style="background: #1a2b4a; color: white;">
+                <th style="padding: 1rem; text-align: left;">Traditional Site</th>
+                <th style="padding: 1rem; text-align: left;">This Redesign</th>
+            </tr>
+            <tr style="background: #f8f8f8;">
+                <td style="padding: 0.75rem;">Text box + apply filters after</td>
+                <td style="padding: 0.75rem;"><strong>Sentence builder combines all inputs</strong></td>
+            </tr>
+            <tr>
+                <td style="padding: 0.75rem;">Generic "Properties in Aspen"</td>
+                <td style="padding: 0.75rem;"><strong>"⛷️ Ski Properties in Aspen"</strong></td>
+            </tr>
+            <tr style="background: #f8f8f8;">
+                <td style="padding: 0.75rem;">Must click to see if it's ski-friendly</td>
+                <td style="padding: 0.75rem;"><strong>"Slope-side Access" tag visible</strong></td>
+            </tr>
+            <tr>
+                <td style="padding: 0.75rem;">No indication of match quality</td>
+                <td style="padding: 0.75rem;"><strong>95% match score + breakdown</strong></td>
+            </tr>
+            <tr style="background: #f8f8f8;">
+                <td style="padding: 0.75rem;">Open 10 tabs to compare</td>
+                <td style="padding: 0.75rem;"><strong>Match dashboard on every property</strong></td>
+            </tr>
+        </table>
+
+        <h2>🎓 Educational Value</h2>
+        <p>This project demonstrates:</p>
+        <ul class="checklist">
+            <li>Application of HCI theory to real-world problems</li>
+            <li>User-centered design methodology</li>
+            <li>Reduction of cognitive load through smart defaults</li>
+            <li>Progressive disclosure of information</li>
+            <li>Clear feedback loops at every interaction stage</li>
+            <li>Transparent system state communication</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>💡 Key Takeaway:</strong> By understanding how users think and act, we can design interfaces that feel intuitive and effortless, not because they're simple, but because they align with natural human cognition.
+        </div>
+
+        <div class="nav-buttons" style="margin-top: 2rem;">
+            <a href="index.html" class="nav-btn">
+                <span class="emoji">▶️</span>
+                Start Exploring
+            </a>
+            <a href="README.md" class="nav-btn">
+                <span class="emoji">📚</span>
+                Read Full Docs
+            </a>
+            <a href="property.html" class="nav-btn">
+                <span class="emoji">🎯</span>
+                See Match Dashboard
+            </a>
+        </div>
+
+        <p style="text-align: center; margin-top: 2rem; color: #999; font-size: 0.9rem;">
+            Built with ❤️ to demonstrate Norman's Action Cycle in practice
+        </p>
+    </div>
+</body>
+</html>
